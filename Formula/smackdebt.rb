@@ -1,21 +1,21 @@
 class Smackdebt < Formula
   desc "Find costly code debt and see whether your changes make it better"
   homepage "https://github.com/bosun-ai/smackdebt"
-  version "0.3.0"
+  version "0.4.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/bosun-ai/smackdebt/releases/download/v0.3.0/smackdebt-aarch64-apple-darwin.tar.xz"
-      sha256 "b5bc3e70a6c80e739d839c8e02922b112b93d678d2a74401c75e83193078ee13"
+      url "https://github.com/bosun-ai/smackdebt/releases/download/v0.4.1/smackdebt-aarch64-apple-darwin.tar.xz"
+      sha256 "087b88c3a378f704a6007b1bea01bdb484225c05b0063379693cbb9f5f76a2ca"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bosun-ai/smackdebt/releases/download/v0.3.0/smackdebt-x86_64-apple-darwin.tar.xz"
-      sha256 "fb2ef4731ab8a1a34c13149949fdcd3146f644e31c62f9aac93b15aa6b0e2469"
+      url "https://github.com/bosun-ai/smackdebt/releases/download/v0.4.1/smackdebt-x86_64-apple-darwin.tar.xz"
+      sha256 "64d056c5f31196c7440df89a3801940ef163d33c3e59abc1b2c9f5ca43b88f24"
     end
   end
   if OS.linux?
     if Hardware::CPU.intel?
-      url "https://github.com/bosun-ai/smackdebt/releases/download/v0.3.0/smackdebt-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b9a8f275f80acc07e1ab243f6900362484bfc0a24ab20318403e47e5b14b820e"
+      url "https://github.com/bosun-ai/smackdebt/releases/download/v0.4.1/smackdebt-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "e1f39cee2e284b681cdb15595554ff7be61ab9caf1dbc84d9c8451ce578a8dcb"
     end
   end
   license "MIT"
